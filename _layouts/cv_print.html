@@ -233,6 +233,13 @@
       }
     }
     
+    /* Let long table cells wrap on phones (screen only; print unaffected) */
+    @media screen and (max-width: 768px) {
+      th, td {
+        overflow-wrap: anywhere;
+      }
+    }
+
     /* Print media overrides */
     @media print {
       body {
