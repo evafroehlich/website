@@ -1,8 +1,8 @@
 /* -- Premium Design System Variables -- */
 
 // Core Sass variables for backward compatibility and layout
-$font-headings: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-$font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+$font-headings: 'Outfit', 'Outfit Fallback', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+$font-body: 'Inter', 'Inter Fallback', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 
 // Base values mapped to CSS variables for dynamic light/dark theme switching
 :root {
