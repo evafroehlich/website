@@ -25,7 +25,7 @@ Then open http://localhost:4000. The site rebuilds when you save a file.
 - Pages: `index.html`, `about.md`, `projects.md`, `contact.md`, `cv-en.md`, `cv-de.md`, `legal.md`.
 - Blog posts: `_posts/`.
 - Page structure (head, header, footer): `_layouts/` and `_includes/`.
-- Colors and styling: `_sass/` (the entry file is `css/main.scss`).
-- Fonts: `assets/fonts/`, declared in `_sass/`.
+- Styling: `css/main.css`, one plain CSS file that visitors receive as-is (no build step). Colors and fonts live in its `:root` block (light) and `[data-theme=dark]` block (dark) at the top.
+- Font files: `assets/fonts/`, declared in the Fonts section of `css/main.css`.
 - Images: `img/`.
 - Site title, description and plugins: `_config.yml`.
