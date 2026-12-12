@@ -102,6 +102,12 @@ img {
   border: 0;
 }
 
+/* Images never exceed their column (post photos are wider than phones) */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 /*- Base reset and system styling -*/
 html {
   background-color: var(--bg-primary);
