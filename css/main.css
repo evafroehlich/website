@@ -161,7 +161,7 @@ blockquote a:not([class]):focus {
 }
 
 /* ==========================================================================
-   PREMIUM POLISH STYLING (Transitions, Scrollbars, Accessibility Focus)
+   2. BASE (continued): transitions, scrollbars, accessibility focus
    ========================================================================== */
 /* 1. Global Premium Theme Transition Smoothing */
 body,
@@ -1931,7 +1931,7 @@ ul li, ol li {
 }
 
 /* ==========================================================================
-   7. ABOUT PAGE TABS & CREDENTIALS REDESIGN
+   7. COMPONENTS (continued): about page tabs and credentials
    ========================================================================== */
 .about-tabs-wrapper {
   display: flex;
