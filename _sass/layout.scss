@@ -69,7 +69,7 @@
 
   .first-name {
     color: var(--text-muted);
-    font-weight: 300;
+    font-weight: 400;
     margin-right: 0.15rem;
     transition: var(--transition-fast);
   }
@@ -336,8 +336,8 @@
    ========================================================================== */
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(15px); }
-  to { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 .js-enabled {

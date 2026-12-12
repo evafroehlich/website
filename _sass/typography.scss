@@ -3,14 +3,6 @@
 /* Inter */
 @font-face {
   font-family: 'Inter';
-  src: url('/assets/fonts/inter-v20-latin-300.woff2') format('woff2');
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Inter';
   src: url('/assets/fonts/inter-v20-latin-regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
@@ -41,15 +33,26 @@
   font-display: swap;
 }
 
-/* Outfit */
+/* Metric-matched fallbacks: shrink/grow Arial to Inter/Outfit metrics so text does not reflow when the web font swaps in */
 @font-face {
-  font-family: 'Outfit';
-  src: url('/assets/fonts/outfit-v15-latin-300.woff2') format('woff2');
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
+  font-family: 'Inter Fallback';
+  src: local('Arial'), local('Roboto'), local('Helvetica');
+  size-adjust: 109.4%;
+  ascent-override: 88.6%;
+  descent-override: 22.1%;
+  line-gap-override: 0%;
 }
 
+@font-face {
+  font-family: 'Outfit Fallback';
+  src: local('Arial'), local('Roboto'), local('Helvetica');
+  size-adjust: 102%;
+  ascent-override: 98%;
+  descent-override: 25.5%;
+  line-gap-override: 0%;
+}
+
+/* Outfit */
 @font-face {
   font-family: 'Outfit';
   src: url('/assets/fonts/outfit-v15-latin-regular.woff2') format('woff2');
