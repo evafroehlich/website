@@ -25,21 +25,20 @@ defaults:
       layout: "post"
 
 # Plugins
-gems:
+plugins:
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-seo-tag
   - jekyll-loading-lazy
+  - jekyll-feed
 
 exclude:
   - Gemfile
   - Gemfile.lock
-  - deploy.sh
   - license.md
   - README.md
-  - .gitignore
-
-# Options
-custom_header: false
-custom_nav_footer: false
-reverse: false
+  - package.json
+  - package-lock.json
+  - vercel.json
+  - node_modules
+  - vendor
