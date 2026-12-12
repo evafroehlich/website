@@ -40,15 +40,15 @@ sitemap: false
   <section id="privacy" class="privacy-section reveal-on-scroll" style="margin-top: 2rem;">
     <h2 class="privacy-title">Privacy Policy</h2>
     <p class="contact-intro" style="font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.75rem;">
-      By visiting this website, technical information about the access is stored in server log files (e.g. IP address, date, time, page retrieved). This data is technically necessary for the secure and reliable operation of the website and is not shared with third parties. No other personal data is stored, no tracking tools are used, and no cookies are set.
-    </p>
-
-    <p class="contact-intro" style="font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.75rem;">
       <strong>Controller:</strong> Eva-Christin Ernst, Richard-Sorge-Str. 59, 10249 Berlin, Germany, <a href="mailto:hello@eva-ernst.me">hello@eva-ernst.me</a>.
     </p>
 
     <p class="contact-intro" style="font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.75rem;">
-      <strong>Hosting and server logs:</strong> This website is hosted by Vercel Inc., USA, which acts as our processor. When you visit, the server processes your IP address, the time of the request, the page retrieved and your browser's user agent. The legal basis is Art. 6(1)(f) GDPR (our legitimate interest in the secure and reliable operation of the website). Log data is kept according to the hosting provider's policy. Data may be transferred to the USA; Vercel Inc. is certified under the EU-US Data Privacy Framework.
+      By visiting this website, technical information about the access is stored in server log files (e.g. IP address, date, time, page retrieved). This data is technically necessary for the secure and reliable operation of the website and is not shared with third parties. No other personal data is stored, no tracking tools are used, and no cookies are set.
+    </p>
+
+    <p class="contact-intro" style="font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.75rem;">
+      <strong>Hosting and server logs:</strong> This website is hosted by Vercel Inc., USA, which acts as our processor. When you visit, the server processes your IP address, the time of the request, the page retrieved and your browser's user agent. The legal basis is Art. 6(1)(f) GDPR (our legitimate interest in the secure and reliable operation of the website). Log data is deleted once it is no longer needed to ensure the security of the service. Data may be transferred to the USA; this is based on the EU Standard Contractual Clauses contained in Vercel's data processing agreement.
     </p>
 
     <p class="contact-intro" style="font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.75rem;">
@@ -56,22 +56,22 @@ sitemap: false
     </p>
 
     <p class="contact-intro" style="font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.75rem;">
-      <strong>Your rights:</strong> You have the right to access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and to object (Art. 21). You also have the right to lodge a complaint with a data protection supervisory authority, for example the Berliner Beauftragte für Datenschutz und Informationsfreiheit.
+      <strong>Your rights:</strong> You have the right to access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and to object (Art. 21). You also have the right to lodge a complaint with a data protection supervisory authority (Art. 77 GDPR), for example the Berliner Beauftragte für Datenschutz und Informationsfreiheit.
     </p>
 
     <hr>
 
     <h2 class="privacy-title">Datenschutzerklärung</h2>
     <p class="contact-intro" style="font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.75rem;">
-      Durch den Besuch dieser Website werden Informationen über den Zugriff in Logfiles auf dem Server gespeichert (z. B. IP-Adresse, Datum, Uhrzeit, abgerufene Seite). Diese Daten sind für den sicheren und zuverlässigen Betrieb der Website technisch zwingend erforderlich und werden nicht an Dritte weitergegeben. Es werden keine weiteren personenbezogenen Daten gespeichert, keine Analysetools verwendet und keine Cookies gesetzt.
-    </p>
-
-    <p class="contact-intro" style="font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.75rem;">
       <strong>Verantwortliche:</strong> Eva-Christin Ernst, Richard-Sorge-Str. 59, 10249 Berlin, Deutschland, <a href="mailto:hello@eva-ernst.me">hello@eva-ernst.me</a>.
     </p>
 
     <p class="contact-intro" style="font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.75rem;">
-      <strong>Hosting und Server-Logfiles:</strong> Diese Website wird von der Vercel Inc., USA, als Auftragsverarbeiterin gehostet. Beim Besuch verarbeitet der Server Ihre IP-Adresse, den Zeitpunkt der Anfrage, die abgerufene Seite und den User-Agent Ihres Browsers. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am sicheren und zuverlässigen Betrieb der Website). Die Logdaten werden entsprechend den Richtlinien des Hosting-Anbieters gespeichert. Eine Übermittlung in die USA ist möglich; die Vercel Inc. ist nach dem EU-US Data Privacy Framework zertifiziert.
+      Durch den Besuch dieser Website werden Informationen über den Zugriff in Logfiles auf dem Server gespeichert (z. B. IP-Adresse, Datum, Uhrzeit, abgerufene Seite). Diese Daten sind für den sicheren und zuverlässigen Betrieb der Website technisch zwingend erforderlich und werden nicht an Dritte weitergegeben. Es werden keine weiteren personenbezogenen Daten gespeichert, keine Analysetools verwendet und keine Cookies gesetzt.
+    </p>
+
+    <p class="contact-intro" style="font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.75rem;">
+      <strong>Hosting und Server-Logfiles:</strong> Diese Website wird von der Vercel Inc., USA, als Auftragsverarbeiterin gehostet. Beim Besuch verarbeitet der Server Ihre IP-Adresse, den Zeitpunkt der Anfrage, die abgerufene Seite und den User-Agent Ihres Browsers. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am sicheren und zuverlässigen Betrieb der Website). Die Logdaten werden gelöscht, sobald sie für die Sicherheit des Dienstes nicht mehr erforderlich sind. Eine Übermittlung in die USA ist möglich; sie beruht auf den EU-Standardvertragsklauseln im Auftragsverarbeitungsvertrag von Vercel.
     </p>
 
     <p class="contact-intro" style="font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.75rem;">
@@ -79,7 +79,7 @@ sitemap: false
     </p>
 
     <p class="contact-intro" style="font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.75rem;">
-      <strong>Ihre Rechte:</strong> Sie haben das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Zudem haben Sie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, z. B. der Berliner Beauftragten für Datenschutz und Informationsfreiheit.
+      <strong>Ihre Rechte:</strong> Sie haben das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Zudem haben Sie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO), z. B. der Berliner Beauftragten für Datenschutz und Informationsfreiheit.
     </p>
   </section>
 </div>
