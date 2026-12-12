@@ -64,6 +64,23 @@ a {
   }
 }
 
+// Links inside running text are underlined so they never rely on colour alone.
+// Unclassed links only: nav, buttons, cards and badges keep their own styling.
+.content a:not([class]),
+p a:not([class]),
+li a:not([class]),
+dd a:not([class]),
+blockquote a:not([class]) {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+
+  &:hover,
+  &:focus {
+    text-decoration-thickness: 2px;
+  }
+}
+
 /* Common classes */
 
 .f-right {
