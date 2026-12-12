@@ -230,12 +230,16 @@
       h3 + p {
         flex-direction: column;
         gap: 0.25rem;
-      }      table {
-        display: block;
-        overflow-x: auto;
       }
     }
     
+    /* Let long table cells wrap on phones (screen only; print unaffected) */
+    @media screen and (max-width: 768px) {
+      th, td {
+        overflow-wrap: anywhere;
+      }
+    }
+
     /* Print media overrides */
     @media print {
       body {
