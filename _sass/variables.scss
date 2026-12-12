@@ -17,16 +17,16 @@ $font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helv
   
   --text-primary: #0f172a;
   --text-secondary: #334155;
-  --text-muted: #64748b;
-  --text-light: #ffffff;
+  --text-muted: #586274;
+  --text-on-accent: #ffffff; // label colour on solid accent fills (>= 4.5:1)
   
-  --accent-emerald: #059669;
-  --accent-emerald-hover: #047857;
-  --accent-emerald-rgb: 5, 150, 105;
+  --accent-emerald: #047857;
+  --accent-emerald-hover: #065f46;
+  --accent-emerald-rgb: 4, 120, 87;
   
-  --accent-gold: #d97706;
-  --accent-gold-hover: #b45309;
-  --accent-gold-rgb: 217, 119, 6;
+  --accent-gold: #a14a08;
+  --accent-gold-hover: #7c3a06;
+  --accent-gold-rgb: 161, 74, 8;
   
   --accent-blue: #0b132b; // Deep Ocean Blue
   
@@ -36,8 +36,8 @@ $font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helv
   --card-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.05), 0 8px 10px -6px rgba(15, 23, 42, 0.05);
   --card-shadow-hover: 0 20px 25px -5px rgba(15, 23, 42, 0.1), 0 10px 10px -5px rgba(15, 23, 42, 0.04);
   
-  --glow-emerald: 0 0 20px rgba(5, 150, 105, 0.15);
-  --glow-gold: 0 0 20px rgba(217, 119, 6, 0.15);
+  --glow-emerald: 0 0 20px rgba(4, 120, 87, 0.15);
+  --glow-gold: 0 0 20px rgba(161, 74, 8, 0.15);
   --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   --transition-fast: all 0.15s ease;
 }
@@ -52,7 +52,7 @@ $font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helv
   --text-primary: #f8fafc;
   --text-secondary: #cbd5e1;
   --text-muted: #94a3b8;
-  --text-light: #ffffff;
+  --text-on-accent: #0b132b; // dark label on the bright dark-mode accents
 
   --accent-emerald: #34d399;
   --accent-emerald-hover: #10b981;
@@ -75,7 +75,6 @@ $font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helv
 }
 
 // Deprecated Sass variable mappings for backwards compatibility with legacy stylesheets
-$green: #059669;
 $background-color: var(--bg-primary);
 $text-color: var(--text-primary);
 $text-light-color: var(--text-secondary);

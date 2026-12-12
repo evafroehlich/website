@@ -3,6 +3,7 @@ layout: default
 title: Legal Notice & Privacy Policy - Eva-Christin Ernst
 permalink: /legal/
 sitemap: false
+lang: de
 ---
 
 <div class="contact-page-container">
