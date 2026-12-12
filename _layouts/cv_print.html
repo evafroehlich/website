@@ -4,9 +4,17 @@
   <meta charset="utf-8">
   <title>{{ page.title }}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
   <style>
+    /* Self-hosted fonts (no third-party requests) */
+    @font-face { font-family: 'Inter'; src: url('{{ '/assets/fonts/inter-v20-latin-regular.woff2' | relative_url }}') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('{{ '/assets/fonts/inter-v20-latin-500.woff2' | relative_url }}') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('{{ '/assets/fonts/inter-v20-latin-600.woff2' | relative_url }}') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('{{ '/assets/fonts/inter-v20-latin-700.woff2' | relative_url }}') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Outfit'; src: url('{{ '/assets/fonts/outfit-v15-latin-600.woff2' | relative_url }}') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Outfit'; src: url('{{ '/assets/fonts/outfit-v15-latin-700.woff2' | relative_url }}') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Outfit'; src: url('{{ '/assets/fonts/outfit-v15-latin-800.woff2' | relative_url }}') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; }
+
     :root {
       --accent-emerald: #0f766e;
       --accent-gold: #b45309;
